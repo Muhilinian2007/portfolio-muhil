@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio of Muhilinian M, an Electronics & Communication Engineering student and Web Developer passionate about Embedded Systems, ARM, DSP, and software.">
+    <meta name="keywords" content="Muhilinian, Muhilinian M, Portfolio, ECE Student, Embedded Systems, ARM Architecture, DSP, Web Developer, Salem, Sona College of Technology">
+    <meta name="author" content="Muhilinian M">
+    <title>Muhilinian M | ECE Student, Embedded Systems & Web Developer</title>
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Glowing Background Decorative Blobs -->
+    <div class="glow-blob" style="top: 10%; left: 5%;"></div>
+    <div class="glow-blob" style="top: 40%; right: 5%; background: var(--accent-secondary);"></div>
+    <div class="glow-blob" style="top: 80%; left: 10%;"></div>
+
+    <!-- 1. HEADER & NAVIGATION BAR -->
+    <header class="navbar" id="main-nav">
+        <div class="nav-container">
+            <a href="#hero" class="logo" id="nav-logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="logo-icon"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                MUHILINIAN<span>.M</span>
+            </a>
+            
+            <nav aria-label="Main Navigation">
+                <ul class="nav-links" id="navigation-links">
+                    <li><a href="#hero" class="nav-link active" id="link-hero">Home</a></li>
+                    <li><a href="#about" class="nav-link" id="link-about">About</a></li>
+                    <li><a href="#skills" class="nav-link" id="link-skills">Skills</a></li>
+                    <li><a href="#timeline" class="nav-link" id="link-timeline">Timeline</a></li>
+                    <li><a href="#projects" class="nav-link" id="link-projects">Projects</a></li>
+                    <li><a href="#hackathons" class="nav-link" id="link-hackathons">Hackathons</a></li>
+                    <li><a href="#workshops" class="nav-link" id="link-workshops">Workshops</a></li>
+                    <li><a href="#certifications" class="nav-link" id="link-certifications">Certificates</a></li>
+                    <li><a href="#education" class="nav-link" id="link-education">Education</a></li>
+                    <li><a href="#resume" class="nav-link" id="link-resume">Resume</a></li>
+                    <li><a href="#contact" class="nav-link" id="link-contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Switcher Slider -->
+                <div class="theme-switch-wrapper" title="Toggle Light/Dark Theme">
+                    <label class="theme-switch" for="theme-checkbox">
+                        <input type="checkbox" id="theme-checkbox" aria-label="Toggle Theme Light/Dark">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+                <!-- Mobile Hamburger Menu Button -->
+                <button class="hamburger" aria-label="Toggle mobile menu" aria-controls="navigation-links">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN APP CONTENT -->
+    <main>
+
+        <!-- 2. HERO SECTION -->
+        <section class="hero" id="hero">
+            <div class="container hero-grid">
+                <div class="hero-content reveal active">
+                    <span class="hero-welcome">Welcome to my space</span>
+                    <h1 class="hero-title">Hi, I'm <span class="highlight-text">Muhilinian M</span></h1>
+                    <div class="typing-container" aria-label="Professional roles">
+                        <span class="typing-text"></span>
+                    </div>
+                    <p class="hero-tagline">“ECE student passionate about Embedded Systems, DSP, ARM Architecture, and Web Development.”</p>
+                    <div class="hero-buttons">
+                        <a href="#resume" class="btn btn-primary" id="btn-hero-resume">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                            Download Resume
+                        </a>
+                        <a href="#projects" class="btn btn-secondary" id="btn-hero-projects">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                            View Projects
+                        </a>
+                        <a href="#contact" class="btn btn-secondary" id="btn-hero-contact">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper reveal active">
+                    <div class="profile-glow"></div>
+                    <div class="profile-card" id="profile-container">
+                        <img src="assets/images/profile.png" alt="Muhilinian M Professional Profile Photo" width="320" height="320">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. ABOUT ME SECTION -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Biography</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-illustration reveal">
+                        <div class="circuit-canvas">
+                            <!-- Premium Tech Circuit overlay vector -->
+                            <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="6" fill="#38bdf8" />
+                                <circle cx="350" cy="50" r="6" fill="#38bdf8" />
+                                <circle cx="200" cy="180" r="8" fill="#a855f7" />
+                                <path d="M50 50H200V180" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 4" />
+                                <path d="M350 50H200" stroke="#38bdf8" stroke-width="2" />
+                                <path d="M200 180H100" stroke="#a855f7" stroke-width="2" />
+                                <rect x="175" y="100" width="50" height="40" rx="4" fill="#334155" stroke="#38bdf8" stroke-width="2"/>
+                                <text x="184" y="124" fill="#f8fafc" font-size="10" font-family="monospace" font-weight="bold">ARM</text>
+                            </svg>
+                            <div class="circuit-overlay-text">
+                                <p>Sona College of Technology, Salem</p>
+                                <span style="font-size:0.75rem; color:var(--text-muted);">Bachelor of Engineering (B.E.) in ECE</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-info reveal">
+                        <h3 class="highlight-text" style="font-size: 1.75rem; font-weight: 700; margin-bottom: 10px;">Engineering Technical Solutions</h3>
+                        <p class="about-text">
+                            I am an Electronics and Communication Engineering student at Sona College of Technology, Salem, with strong interest in Embedded Systems, ARM Architecture, DSP, and Web Development. I enjoy building technical solutions and continuously learning emerging technologies in both electronics and software domains.
+                        </p>
+                        <p class="about-text">
+                            I am passionate about problem solving, teamwork, leadership, and participating in technical events such as hackathons, workshops, and paper presentations.
+                        </p>
+                        <div class="about-features">
+                            <div class="about-feature-card glass-card">
+                                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                                <h4>Hardware</h4>
+                                <p>Embedded &amp; Circuits</p>
+                            </div>
+                            <div class="about-feature-card glass-card">
+                                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                                <h4>Software</h4>
+                                <p>Web &amp; Algorithm Logic</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. SKILLS SECTION -->
+        <section class="section" id="skills">
+            <div class="container reveal">
+                <div class="section-header">
+                    <span class="section-subtitle">Abilities</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                </div>
+                <div class="skills-grid">
+                    <!-- Category 1: Technical Skills -->
+                    <div class="skill-category glass-card" id="skills-tech">
+                        <div class="skill-category-header">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6L2 12l6 6"></path></svg>
+                            <h3 class="skill-category-title">Technical Skills</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">C Programming</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Java</span>
+                                    <span class="skill-percent">70%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="70"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML &amp; CSS</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="90"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">SQL</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="75"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 2: Tools & Platforms -->
+                    <div class="skill-category glass-card" id="skills-tools">
+                        <div class="skill-category-header">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                            <h3 class="skill-category-title">Tools &amp; Platforms</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Git &amp; GitHub</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">VS Code</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">MATLAB</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="75"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">KiCad</span>
+                                    <span class="skill-percent">70%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="70"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Arduino IDE</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="80"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 3: Areas of Interest -->
+                    <div class="skill-category glass-card" id="skills-interests">
+                        <div class="skill-category-header">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                            <h3 class="skill-category-title">Areas of Interest</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Embedded Systems</span>
+                                    <span class="skill-percent">95%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="95"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">DSP &amp; Signal Systems</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="75"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">ARM Architecture</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Web Development</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Electronics Design (PCB)</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="75"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Category 4: Soft Skills -->
+                    <div class="skill-category glass-card" id="skills-soft">
+                        <div class="skill-category-header">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M16 3.13a4 4 0 0 1 0 7.75M23 21v-2a4 4 0 0 0-3-3.87M9 7a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"></path></svg>
+                            <h3 class="skill-category-title">Soft Skills</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Teamwork &amp; Collaboration</span>
+                                    <span class="skill-percent">95%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="95"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Communication</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="90"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Leadership</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Presentation Skills</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar-bg"><div class="skill-bar-fill" data-percent="90"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. TIMELINE SECTION (Workshops, Certifications, Events) -->
+        <section class="timeline-section" id="timeline">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Milestones</span>
+                    <h2 class="section-title">Timeline of Events &amp; Workshops</h2>
+                </div>
+                <div class="timeline-wrapper">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-node"></div>
+                        <div class="timeline-content-wrapper">
+                            <div class="timeline-card glass-card">
+                                <div class="timeline-card-header">
+                                    <span class="timeline-tag">Workshop</span>
+                                    <span class="timeline-date">Thiran 2025</span>
+                                </div>
+                                <h3 class="timeline-title">Exploring Extended Reality</h3>
+                                <p class="timeline-org">Sri Eshwar College of Engineering</p>
+                                <p class="timeline-desc">Acquired hands-on knowledge regarding Virtual Reality (VR), Augmented Reality (AR), and Extended Reality (XR) architectures.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-node"></div>
+                        <div class="timeline-content-wrapper">
+                            <div class="timeline-card glass-card">
+                                <div class="timeline-card-header">
+                                    <span class="timeline-tag">Hackathon</span>
+                                    <span class="timeline-date">SIH 2025</span>
+                                </div>
+                                <h3 class="timeline-title">Smart India Hackathon 2025</h3>
+                                <p class="timeline-org">Sona College of Technology</p>
+                                <p class="timeline-desc">Worked as **Team Coordinator**, collaborating with a multi-disciplinary team on innovative real-world engineering problem solving.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-node"></div>
+                        <div class="timeline-content-wrapper">
+                            <div class="timeline-card glass-card">
+                                <div class="timeline-card-header">
+                                    <span class="timeline-tag">Certification</span>
+                                    <span class="timeline-date">2025</span>
+                                </div>
+                                <h3 class="timeline-title">Electronics &amp; PCB Design</h3>
+                                <p class="timeline-org">Udemy Online Certification</p>
+                                <p class="timeline-desc">Completed a comprehensive curriculum on fundamental electronic circuit designing and structural PCB Layout planning.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-node"></div>
+                        <div class="timeline-content-wrapper">
+                            <div class="timeline-card glass-card">
+                                <div class="timeline-card-header">
+                                    <span class="timeline-tag">Event</span>
+                                    <span class="timeline-date">2026</span>
+                                </div>
+                                <h3 class="timeline-title">Ideathon 2026</h3>
+                                <p class="timeline-org">Tamizan Skills</p>
+                                <p class="timeline-desc">Spearheaded the technical development as **Team Leader** and earned official participation certification for innovative ideation.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. PROJECTS SECTION -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Showcase</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 Placeholder (Embedded Systems) -->
+                    <article class="project-card glass-card reveal" id="project-embedded">
+                        <span class="project-badge-upcoming">Upcoming</span>
+                        <div class="project-img-container">
+                            <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2" ry="2"></rect><path d="M6 6h12v12H6z"></path><path d="M9 9h6v6H9z"></path></svg>
+                        </div>
+                        <div class="project-card-body">
+                            <span class="project-card-tag">Embedded Systems</span>
+                            <h3 class="project-card-title">ARM/DSP Microcontrollers</h3>
+                            <p class="project-card-desc">Projects will be updated soon. Focus areas include embedded digital signal filters, circuit implementation, and real-time processing.</p>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 Placeholder (IoT) -->
+                    <article class="project-card glass-card reveal" id="project-iot">
+                        <span class="project-badge-upcoming">Upcoming</span>
+                        <div class="project-img-container">
+                            <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 1-10 10A10 10 0 0 1 12 2zm0 18a8 8 0 1 0-8-8 8 8 0 0 0 8 8zm0-13a5 5 0 1 1-5 5 5 5 0 0 1 5-5z"></path></svg>
+                        </div>
+                        <div class="project-card-body">
+                            <span class="project-card-tag">IoT Development</span>
+                            <h3 class="project-card-title">Smart IoT Applications</h3>
+                            <p class="project-card-desc">Projects will be updated soon. Integrating microcontroller sensors and telemetry dashboards using local cloud APIs.</p>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 Placeholder (Web App) -->
+                    <article class="project-card glass-card reveal" id="project-web">
+                        <span class="project-badge-upcoming">Upcoming</span>
+                        <div class="project-img-container">
+                            <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6L2 12l6 6"></path></svg>
+                        </div>
+                        <div class="project-card-body">
+                            <span class="project-card-tag">Web Applications</span>
+                            <h3 class="project-card-title">Custom Web Interfaces</h3>
+                            <p class="project-card-desc">Projects will be updated soon. Creating highly interactive frontend dashboards and software structures for engineering data visualization.</p>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 Placeholder (PCB) -->
+                    <article class="project-card glass-card reveal" id="project-pcb">
+                        <span class="project-badge-upcoming">Upcoming</span>
+                        <div class="project-img-container">
+                            <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path><path d="M12 8v8"></path></svg>
+                        </div>
+                        <div class="project-card-body">
+                            <span class="project-card-tag">PCB Design</span>
+                            <h3 class="project-card-title">Hardware Layout &amp; Fabrication</h3>
+                            <p class="project-card-desc">Projects will be updated soon. Designing custom electronic schematics and multilayered circuit footprints using KiCad.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. HACKATHONS & TECHNICAL EVENTS SECTION -->
+        <section class="section" id="hackathons">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Innovation</span>
+                    <h2 class="section-title">Hackathons &amp; Technical Events</h2>
+                </div>
+                <div class="events-grid">
+                    <!-- Event 1 -->
+                    <div class="event-card glass-card reveal" id="event-techathon">
+                        <div class="event-icon-box">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                        </div>
+                        <h3 class="event-title">Techathon 2025</h3>
+                        <p class="event-meta">Organizer: <strong>Sona College of Technology</strong></p>
+                        <p class="event-meta">Role: <strong>Team Leader</strong></p>
+                        <span class="event-achievement">Participated in innovation challenges</span>
+                    </div>
+
+                    <!-- Event 2 -->
+                    <div class="event-card glass-card reveal" id="event-sih">
+                        <div class="event-icon-box">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M16 3.13a4 4 0 0 1 0 7.75M23 21v-2a4 4 0 0 0-3-3.87M9 7a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"></path></svg>
+                        </div>
+                        <h3 class="event-title">Smart India Hackathon 2025</h3>
+                        <p class="event-meta">Organizer: <strong>Sona College of Technology</strong></p>
+                        <p class="event-meta">Role: <strong>Team Coordinator</strong></p>
+                        <span class="event-achievement">Collaborated on innovative problem-solving ideas</span>
+                    </div>
+
+                    <!-- Event 3 -->
+                    <div class="event-card glass-card reveal" id="event-ideathon">
+                        <div class="event-icon-box">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <h3 class="event-title">Ideathon 2026</h3>
+                        <p class="event-meta">Organizer: <strong>Tamizan Skills</strong></p>
+                        <p class="event-meta">Role: <strong>Team Leader</strong></p>
+                        <span class="event-achievement">Received participation certification</span>
+                    </div>
+
+                    <!-- Event 4 -->
+                    <div class="event-card glass-card reveal" id="event-bwi">
+                        <div class="event-icon-box">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 11.03a4 4 0 1 1-4-4 4 4 0 0 1 4 4z"></path><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"></path></svg>
+                        </div>
+                        <h3 class="event-title">Build with India 2025</h3>
+                        <p class="event-meta">Organizer: <strong>HackWithIndia</strong></p>
+                        <p class="event-meta">Role: <strong>Team Member</strong></p>
+                        <span class="event-achievement">Collaborated on technical events</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. WORKSHOPS & TRAINING SECTION -->
+        <section class="section" id="workshops">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Learning</span>
+                    <h2 class="section-title">Workshops &amp; Practical Training</h2>
+                </div>
+                <div class="workshops-grid">
+                    <!-- Workshop 1 -->
+                    <div class="workshop-card glass-card reveal" id="workshop-pc">
+                        <span class="workshop-org">ECE Dept. Sona College</span>
+                        <h3 class="workshop-title">PC Assembling Workshop</h3>
+                        <div class="workshop-learn">
+                            <h5>Key Insights:</h5>
+                            <ul class="workshop-list">
+                                <li class="workshop-item">
+                                    <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    PC hardware components identification
+                                </li>
+                                <li class="workshop-item">
+                                    <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    Structural assembly process
+                                </li>
+                                <li class="workshop-item">
+                                    <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    Electronics involved in computing
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Workshop 2 -->
+                    <div class="workshop-card glass-card reveal" id="workshop-pcb">
+                        <span class="workshop-org">Sunshiv Electronic Solution</span>
+                        <h3 class="workshop-title">PCB Design Workshop</h3>
+                        <div class="workshop-learn">
+                            <h5>Key Insights:</h5>
+                            <ul class="workshop-list">
+                                <li class="workshop-item">
+                                    <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    Fundamental PCB layout principles
+                                </li>
+                                <li class="workshop-item">
+                                    <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    Electronic component footprints
+                                </li>
+                                <li class="workshop-item">
+                                    <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    Direct physical circuit implementation
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Workshop 3 -->
+                    <div class="workshop-card glass-card reveal" id="workshop-xr">
+                        <span class="workshop-org">Sri Eshwar College (Thiran)</span>
+                        <h3 class="workshop-title">Exploring Extended Reality</h3>
+                        <div class="workshop-learn">
+                            <h5>Key Insights:</h5>
+                            <ul class="workshop-list">
+                                <li class="workshop-item">
+                                    <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    Extended Reality (XR) frameworks
+                                </li>
+                                <li class="workshop-item">
+                                    <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    Virtual Reality (VR) environments
+                                </li>
+                                <li class="workshop-item">
+                                    <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    Augmented Reality (AR) overlays
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Workshop 4 -->
+                    <div class="workshop-card glass-card reveal" id="workshop-devfest">
+                        <span class="workshop-org">GDG Salem</span>
+                        <h3 class="workshop-title">DevFest 2024</h3>
+                        <div class="workshop-learn">
+                            <h5>Key Insights:</h5>
+                            <ul class="workshop-list">
+                                <li class="workshop-item">
+                                    <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    Technology-focused ecosystem sessions
+                                </li>
+                                <li class="workshop-item">
+                                    <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    Google Developer community activities
+                                </li>
+                                <li class="workshop-item">
+                                    <svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    Insights into emerging software tools
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. CERTIFICATIONS SECTION -->
+        <section class="section" id="certifications">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Credentials</span>
+                    <h2 class="section-title">Certifications &amp; Courses</h2>
+                </div>
+                <div class="certs-grid">
+                    <!-- Cert 1 -->
+                    <div class="cert-card glass-card reveal" id="cert-pcb">
+                        <div class="cert-icon">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <h3 class="cert-title">Crash Course in Electronics &amp; PCB Design</h3>
+                        <div class="cert-meta">
+                            <span class="cert-platform">Udemy</span>
+                            <span class="cert-year">2025</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2 -->
+                    <div class="cert-card glass-card reveal" id="cert-fsp">
+                        <div class="cert-icon">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                        </div>
+                        <h3 class="cert-title">FSP Data Processing &amp; Visualization</h3>
+                        <div class="cert-meta">
+                            <span class="cert-platform">Future Skills Prime</span>
+                            <span class="cert-year">2026</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3 -->
+                    <div class="cert-card glass-card reveal" id="cert-data">
+                        <div class="cert-icon">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2z"></path><path d="M18 14h-8"></path><path d="M15 18H8"></path></svg>
+                        </div>
+                        <h3 class="cert-title">Acquiring Data</h3>
+                        <div class="cert-meta">
+                            <span class="cert-platform">Future Skills Prime</span>
+                            <span class="cert-year">2026</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 4 -->
+                    <div class="cert-card glass-card reveal" id="cert-design">
+                        <div class="cert-icon">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+                        </div>
+                        <h3 class="cert-title">Design Thinking - A Primer</h3>
+                        <div class="cert-meta">
+                            <span class="cert-platform">NPTEL Online</span>
+                            <span class="cert-year">2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. EDUCATION SECTION -->
+        <section class="section" id="education">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Academic</span>
+                    <h2 class="section-title">Education History</h2>
+                </div>
+                <div class="education-box reveal">
+                    <div class="education-card glass-card" id="edu-card-sona">
+                        <div class="education-logo-container">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
+                        </div>
+                        <div class="education-details">
+                            <span class="edu-gpa-badge" style="align-self: flex-start;">CGPA: 8.06</span>
+                            <h3 class="edu-degree">Bachelor of Engineering (B.E.)</h3>
+                            <h4 class="edu-college">Electronics and Communication Engineering</h4>
+                            <p style="font-weight: 500; font-size: 0.95rem;">Sona College of Technology, Salem</p>
+                            <div class="edu-meta">
+                                <span class="edu-meta-item">
+                                    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                                    Duration: 2024 – 2028
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. ACHIEVEMENTS & ACTIVITIES SECTION -->
+        <section class="section" id="achievements">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Milestones</span>
+                    <h2 class="section-title">Achievements &amp; Activities</h2>
+                </div>
+                <div class="achievements-grid">
+                    <!-- Achievement 1 -->
+                    <div class="achievement-card glass-card reveal" id="achieve-ramanujan">
+                        <span class="achievement-num">01</span>
+                        <div class="achievement-content">
+                            <h3 class="achievement-card-title">Srinivasa Ramanujan Competition</h3>
+                            <p class="achievement-card-desc">Participated in the state-level mathematical competitive exams conducted by ISTE in 2024.</p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement 2 -->
+                    <div class="achievement-card glass-card reveal" id="achieve-paper">
+                        <span class="achievement-num">02</span>
+                        <div class="achievement-content">
+                            <h3 class="achievement-card-title">Paper Presentation</h3>
+                            <p class="achievement-card-desc">Presented research on **Electro Minds** at Thiran 2026 held at Sri Eshwar College of Engineering.</p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement 3 -->
+                    <div class="achievement-card glass-card reveal" id="achieve-quiz">
+                        <span class="achievement-num">03</span>
+                        <div class="achievement-content">
+                            <h3 class="achievement-card-title">Technical Quiz</h3>
+                            <p class="achievement-card-desc">Successfully participated in the English Club Technical Quiz at Sona College of Technology.</p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement 4 -->
+                    <div class="achievement-card glass-card reveal" id="achieve-leef">
+                        <span class="achievement-num">04</span>
+                        <div class="achievement-content">
+                            <h3 class="achievement-card-title">Event Organizing</h3>
+                            <p class="achievement-card-desc">Organized **LEEF'2025** as part of the core student English Club activities.</p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement 5 -->
+                    <div class="achievement-card glass-card reveal" id="achieve-marathon">
+                        <span class="achievement-num">05</span>
+                        <div class="achievement-content">
+                            <h3 class="achievement-card-title">Sonathon 2026</h3>
+                            <p class="achievement-card-desc">Completed the 3 Kilometer Marathon run organized in Salem by the college community.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 12. RESUME SECTION -->
+        <section class="section" id="resume">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Documents</span>
+                    <h2 class="section-title">Curriculum Vitae</h2>
+                </div>
+                <div class="resume-box reveal">
+                    <div class="resume-card glass-card" id="resume-preview-container">
+                        <div class="resume-icon-container">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                        </div>
+                        <h3 class="resume-title">Muhilinian's Professional Resume</h3>
+                        <span class="resume-status">Resume will be uploaded soon</span>
+                        <p class="resume-preview-msg">I am currently updating my resume with the latest hackathon results, technical credentials, and upcoming embedded projects. The download and interactive PDF visual preview will be available soon.</p>
+                        <button class="btn btn-primary" style="opacity:0.6; cursor:not-allowed;" disabled id="btn-resume-download">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                            Download PDF (Coming Soon)
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 13. CONTACT SECTION -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact Information</h2>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info-list reveal">
+                        <!-- Email -->
+                        <div class="contact-info-item glass-card" id="contact-email">
+                            <div class="contact-info-icon">
+                                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div class="contact-info-details">
+                                <h4>Email</h4>
+                                <a href="mailto:muhilinianprofessional07@gmail.com">muhilinianprofessional07@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="contact-info-item glass-card" id="contact-phone">
+                            <div class="contact-info-icon">
+                                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            </div>
+                            <div class="contact-info-details">
+                                <h4>Phone</h4>
+                                <a href="tel:9080401126">9080401126</a>
+                            </div>
+                        </div>
+
+                        <!-- Location -->
+                        <div class="contact-info-item glass-card" id="contact-location">
+                            <div class="contact-info-icon">
+                                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                            <div class="contact-info-details">
+                                <h4>Location</h4>
+                                <p>Salem, Tamil Nadu</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Contact Form -->
+                    <div class="contact-form-container glass-card reveal">
+                        <form class="contact-form" id="portfolio-contact-form">
+                            <div class="form-group">
+                                <label for="form-name">Your Name</label>
+                                <input type="text" id="form-name" class="form-input" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Your Email</label>
+                                <input type="email" id="form-email" class="form-input" placeholder="Enter your email address" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" class="form-input" placeholder="Enter the subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" class="form-input" placeholder="Write your message here..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" id="btn-submit-form" style="width: 100%; justify-content: center;">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 14. FOOTER -->
+    <footer class="footer" id="portfolio-footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                MUHILINIAN<span>.M</span>
+            </div>
+            
+            <!-- Social Professional Profiles -->
+            <div class="footer-socials">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" title="LinkedIn Profile" id="profile-linkedin">
+                    <svg fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" title="GitHub Profile" id="profile-github">
+                    <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path></svg>
+                </a>
+            </div>
+            
+            <p class="footer-text">&copy; 2026 Muhilinian M. All Rights Reserved. Built with custom HTML5, CSS3, and JavaScript.</p>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
